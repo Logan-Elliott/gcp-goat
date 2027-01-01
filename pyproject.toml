@@ -27,7 +27,7 @@ classifiers = [
   "Topic :: Security",
 ]
 dependencies = [
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "Flask>=3.0,<4",
   "google-api-python-client>=2.128,<3",
   "google-auth-httplib2>=0.2,<1",
